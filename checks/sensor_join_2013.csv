@@ -1,0 +1,7 @@
+measure,dmsp_2013,viirs_on_dmsp_scale_2013,difference_pct
+sum_dn,133442.6,138624.1,3.9
+above_dn_8_km2,3077.7,3450.7,12.1
+lit_km2,2145.8,2265.5,5.6
+bright_km2,1591.0,1585.9,-0.3
+saturated_km2,1102.0,824.3,-25.2
+square_correlation,,,0.9871
