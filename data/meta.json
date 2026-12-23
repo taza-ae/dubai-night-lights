@@ -1,0 +1,31 @@
+{
+ "empty_desert_squares": 720,
+ "harmonized_doi": "10.6084/m9.figshare.9828827.v10",
+ "harmonized_figshare_version": 10,
+ "harmonized_years": [
+  1992,
+  2024
+ ],
+ "land_km2_worldpop_mask": 3890.4,
+ "points_per_square": 100,
+ "region_km2": 5033.2,
+ "squares": 5226,
+ "squares_by_class": {
+  "built_2000_2020": 278,
+  "built_by_2000": 543,
+  "open": 4405
+ },
+ "thresholds": {
+  "built_ha": 5.0,
+  "dn_bright": 50,
+  "dn_lit": 30,
+  "dn_low": 8,
+  "dn_saturated": 62,
+  "viirs_bright": 50.0,
+  "viirs_lit": 5.0
+ },
+ "viirs_years": [
+  2012,
+  2024
+ ]
+}

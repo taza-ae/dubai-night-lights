@@ -1,0 +1,14 @@
+year,copy,eog_version,composite,months,sum_of_lights,sum_of_lights_with_sea,mean_radiance_land,lit_km2,bright_km2,sum_built_by_2000,sum_built_2000_2020,sum_open,brightest_square
+2012,openlandmap,V2.1,vcm,from April,51993,55176,13.36,1537.8,324.9,30990,5936,15067,300.7
+2013,openlandmap,V2.1,vcm,full year,58200,61372,14.96,1534.7,389.6,35514,7074,15612,341.5
+2014,openlandmap,V2.1,vcmsl,full year,60701,63944,15.6,1580.2,408.5,36921,7582,16198,335.1
+2015,openlandmap,V2.1,vcmsl,full year,63334,66940,16.28,1601.3,433.5,38414,8051,16869,357.6
+2016,openlandmap,V2.1,vcmsl,full year,66834,70568,17.18,1645.3,473.0,40008,8887,17939,374.7
+2017,openlandmap,V2.1,vcmsl,full year,71105,74834,18.28,1725.2,522.1,41121,10017,19967,336.1
+2018,openlandmap,V2.1,vcmsl,full year,77157,81496,19.83,1846.1,562.2,43034,11531,22591,359.7
+2019,openlandmap,V2.1,vcmsl,full year,78989,83484,20.3,1870.4,593.5,43289,11762,23938,364.9
+2020,openlandmap,V2.1,vcmsl,full year,76869,80802,19.76,1873.0,580.9,41126,11810,23934,309.2
+2021,openlandmap,V2.1,vcmsl,full year,81153,85554,20.86,1935.2,612.4,42354,12994,25805,365.0
+2022,worldpop,V2.2,vcmsl,full year,84634,,21.75,1889.3,641.6,44638,13720,26276,387.9
+2023,worldpop,V2.2,vcmsl,full year,89880,,23.1,1976.6,685.4,47556,13982,28342,296.2
+2024,openlandmap_whole_units,V2.2,vcmsl,full year,96986,,24.93,2086.3,726.6,51579,14508,30899,409.6
