@@ -1,0 +1,98 @@
+{
+  "name": "dubai-night-lights",
+  "github": "taza-ae/dubai-night-lights",
+  "doi": "",
+  "title": "Dubai Night Lights 1992 to 2024",
+  "subtitle": "How bright Dubai is at night, every year, city total and 1 km grid",
+  "pretty_name": "Dubai night lights, 1992 to 2024",
+  "licence": {
+    "hf": {
+      "license": "cc-by-4.0"
+    },
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "data/*.csv",
+    "data/grid/*.csv",
+    "checks/*.csv",
+    "METHOD.md",
+    "SOURCES.md",
+    "FACTS.md",
+    "GAPS.md",
+    "DATA-DICTIONARY.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "hf_images": [
+    "img/dubai-lighting-up.webp"
+  ],
+  "cover": ".github/social-preview.jpg",
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "night-lights",
+    "nighttime-lights",
+    "viirs",
+    "dmsp",
+    "urban-growth",
+    "light-pollution",
+    "remote-sensing",
+    "geospatial",
+    "open-data",
+    "tabular"
+  ],
+  "hf_size": "10K<n<100K",
+  "hf_configs": [
+    {
+      "config_name": "viirs_by_year",
+      "data_files": "data/viirs_by_year.csv",
+      "default": true
+    },
+    {
+      "config_name": "harmonized_by_year",
+      "data_files": "data/harmonized_by_year.csv"
+    },
+    {
+      "config_name": "lights_vs_built",
+      "data_files": "data/lights_vs_built.csv"
+    },
+    {
+      "config_name": "threshold_sensitivity",
+      "data_files": "data/threshold_sensitivity.csv"
+    },
+    {
+      "config_name": "grid_cells",
+      "data_files": "data/grid/cells.csv"
+    },
+    {
+      "config_name": "grid_viirs",
+      "data_files": "data/grid/viirs_radiance_by_year.csv"
+    },
+    {
+      "config_name": "grid_harmonized",
+      "data_files": "data/grid/harmonized_dn_by_year.csv"
+    }
+  ],
+  "kaggle_keywords": [
+    "geography",
+    "earth and nature",
+    "geospatial analysis",
+    "asia",
+    "tabular",
+    "environment"
+  ],
+  "notebook_title": "Dubai night lights: starter notebook",
+  "sources": "VIIRS Nighttime Lights V2, Earth Observation Group, Colorado School of Mines (CC BY 4.0), read through OpenLandMap (https://doi.org/10.5281/zenodo.17294744) and WorldPop (https://doi.org/10.5258/SOTON/WP00772). Harmonised DMSP and VIIRS night lights 1992 to 2024, Li, Zhou, Zhao and Zhao (https://doi.org/10.6084/m9.figshare.9828827.v10, CC BY 4.0). Built-up surface: GHSL GHS-BUILT-S R2023A, European Commission JRC (CC BY 4.0), through https://github.com/taza-ae/dubai-from-space.",
+  "update_frequency": "quarterly",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-night-lights",
+  "notebook_tags": [
+    "geography",
+    "asia",
+    "beginner",
+    "pandas"
+  ]
+}
