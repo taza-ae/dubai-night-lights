@@ -1,0 +1,7 @@
+epoch,built_kind,built_km2,lights_kind,lit_km2,lit_per_built,sum_dn,built_squares_lit_pct,lit_outside_built_squares_pct,rank_correlation_dn,viirs_sum_of_lights,viirs_per_built_km2,rank_correlation_viirs
+1995,interpolated,88.43,calDMSP,881.1,9.96,62779,80.8,60.4,0.507,,,
+2000,observed,117.58,calDMSP,1072.9,9.13,72109,82.6,58.3,0.517,,,
+2005,interpolated,126.51,calDMSP,1520.1,12.02,93510,93.5,64.9,0.572,,,
+2010,interpolated,138.5,calDMSP,2025.1,14.62,119600,97.4,70.2,0.592,,,
+2015,interpolated,153.68,simVIIRS,2291.6,14.91,141552,97.2,70.4,0.606,63334,412,0.71
+2020,interpolated,173.76,simVIIRS,2581.5,14.86,163285,96.9,69.3,0.569,76869,442,0.684
