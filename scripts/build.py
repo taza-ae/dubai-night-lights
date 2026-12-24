@@ -57,10 +57,14 @@ def write_csv(path, header, rows):
 
 
 def r(x, n=1):
-    """Round for the tables; an empty cell for a missing value."""
+    """Round for the tables; an empty cell for a missing value.
+
+    The first rounding drops floating-point noise, so a mean of exactly 0.25 or 2.5 rounds the same way
+    under every numpy version.
+    """
     if x is None or (isinstance(x, float) and not np.isfinite(x)):
         return ""
-    v = round(float(x), n)
+    v = round(round(float(x), 9), n)
     return int(v) if n == 0 else v
 
 
@@ -92,10 +96,15 @@ class Sampler:
         return a[row, col] * scale
 
 
+def average_ranks(a):
+    """Ranks from 1, equal values share the mean of their ranks. Values are compared to nine decimals."""
+    _, index, count = np.unique(np.round(a, 9), return_inverse=True, return_counts=True)
+    last = np.cumsum(count)
+    return (last - (count - 1) / 2.0)[index.ravel()]
+
+
 def spearman(a, b):
-    ra = np.argsort(np.argsort(a)).astype("f8")
-    rb = np.argsort(np.argsort(b)).astype("f8")
-    return float(np.corrcoef(ra, rb)[0, 1])
+    return float(np.corrcoef(average_ranks(a), average_ranks(b))[0, 1])
 
 
 def main():
