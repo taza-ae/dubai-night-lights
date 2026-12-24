@@ -195,9 +195,14 @@ Details in [`LICENSE.md`](LICENSE.md). None of the source organisations has revi
 
 ## More open data from Taza
 
-- [dubai-from-space](https://github.com/taza-ae/dubai-from-space): green area every year since 1984 and built-up surface since 1975, on the same grid.
-- [dubai-coastline](https://github.com/taza-ae/dubai-coastline): Dubai's shoreline every year since 1984 and the land each island added.
-- [dubai-climate](https://github.com/taza-ae/dubai-climate): Dubai climate as felt at home, month by month since 1940.
-- All of Taza's open data and tools: [github.com/taza-ae](https://github.com/taza-ae).
+- [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
+  from satellite data
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
+  by year
+- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the
+  land each island added
+- [The coast Dubai built](https://github.com/taza-ae/dubai-reclaimed-story): a scroll story of the shore changing
+  since 1984, with charts and a film to reuse
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 To see what homes in the lit-up parts of the city sell and rent for, open the [map of Dubai homes](https://taza.ae/).
