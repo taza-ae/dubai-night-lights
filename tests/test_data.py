@@ -114,11 +114,11 @@ class Repository(unittest.TestCase):
             self.assertEqual({len(x) for x in r}, {len(r[0])}, p)
 
     def test_local_links_exist(self):
-        for doc in ("README.md", "METHOD.md", "SOURCES.md", "LICENSE.md"):
-            for link in re.findall(r"\]\(([^)#]+)\)|(?:src|srcset)=\"([^\"]+)\"", text(doc)):
+        for doc in ("README.md", "METHOD.md", "SOURCES.md", "LICENSE.md", "docs/index.html", "docs/ar.html"):
+            for link in re.findall(r"\]\(([^)#]+)\)|(?:src|srcset)=\"([^\"]+)\"", text(*doc.split("/"))):
                 link = link[0] or link[1]
                 if not link.startswith("http"):
-                    self.assertTrue(os.path.exists(os.path.join(ROOT, link)), doc + " -> " + link)
+                    self.assertTrue(os.path.exists(os.path.join(ROOT, os.path.dirname(doc), link)), doc + " -> " + link)
 
     def test_edition_limits(self):
         e = json.loads(text(".github", "editions", self.NAME, "edition.json"))
