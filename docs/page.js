@@ -12,7 +12,7 @@
     oldName: 'أقمار DMSP', newName: 'VIIRS', join2: 'تغير الجهاز', both: '2013 بالجهاز الجديد',
     parts: ['مناطق مبنية قبل عام 2000', 'مناطق بُنيت بين 2000 و2020', 'ما عدا ذلك: طرق وموانئ ومطارات ومواقع بناء وصحراء'], total: 'المجموع', thousand: ' ألف', play: 'تشغيل', pause: 'إيقاف'
   } : {
-    km2: 'km²', glow: 'under the glow', times: function (x) { return '×' + x + ' since ' + FIRST; },
+    km2: 'km²', glow: 'under the glow', times: function (x) { return '×' + x + ' vs ' + FIRST; },
     square: '1 km square', of: ' of 63',
     old: '<b>DMSP satellites, 1992 to 2013.</b> Five of them in turn, each a little different. Read decades here, not single years.',
     join: '<b>In 2014 the instrument changes.</b> 2013 is the one year measured both ways, and the newer sensor shows ' + D.join.pct + '% more land under the glow. Nearly all of the step from 2013 to 2014 is the instrument, not the city.',
