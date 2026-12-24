@@ -9,6 +9,6 @@ Each with its file. Credit: `Source: Taza (https://taza.ae), dubai-night-lights`
 5. Squares built up between 2000 and 2020 doubled their light between 2013 and 2024 (+105%); those built up by 2000 brightened by 45%. `data/viirs_by_year.csv`
 6. Land at 50 nW/cm²/sr or more, the level of busy city streets and ports, grew from 390 km² in 2013 to 727 km² in 2024. `data/viirs_by_year.csv`
 7. Between 1995 and 2020 land under the glow grew 2.9 times while ground under roofs grew 2.0 times. `data/lights_vs_built.csv`
-8. VIIRS saw some light in 9% of 720 desert squares with no roof within 3 km in 2013, and in 47% in 2024. `checks/empty_desert.csv`
+8. VIIRS saw some light in 9% of 720 desert squares with no roof within 3 km in 2013, and in 47% in 2024. A hint, not proof: the largest jump, from 17% to 30%, came in the single year 2019, and the filter for faint light may have changed. `checks/empty_desert.csv`
 9. Two independent open copies of the VIIRS yearly files agree within 1% over Dubai for every year from 2015 to 2023. `checks/viirs_copies.csv`
 10. Night lights show light seen from space after midnight. They do not measure population, income or electricity use.

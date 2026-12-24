@@ -70,8 +70,17 @@ Only the 2000 epoch of GHSL in this comparison is observed; the others are inter
 ## Empty desert
 
 720 squares have no roofs within 3 km. They show how far glow and noise reach: VIIRS put some light in 9% of them in
-2013, 37% in 2021 and 47% in 2024 (`checks/empty_desert.csv`). A mask that lets more dim light through in later years
-would look the same as real growth, so take this one as a hint.
+2013, 37% in 2021 and 47% in 2024 (`checks/empty_desert.csv`). The largest step, from 17% to 30%, came in the single
+year 2019. A mask that lets more dim light through in later years would look the same as real growth, so take this one as
+a hint.
+
+## Looking for a new year
+
+Zenodo gives every new version of a data set its own record number, so a script that asks one fixed record would show the
+same version for ever. `scripts/look.py` starts from the number all versions share
+([10.5281/zenodo.7750174](https://doi.org/10.5281/zenodo.7750174)) and follows it to the latest one; figshare and
+WorldPop are asked at their own addresses. The answers are compared with what the tables were built from
+(`data/meta.json`) and written to `checks/last_checked.csv` every month.
 
 ## Rebuild it
 

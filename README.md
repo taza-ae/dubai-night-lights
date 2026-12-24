@@ -2,17 +2,18 @@
   <a href="https://taza.ae/"><img src="img/cover.jpg" alt="Dubai night lights by Taza: an octopus in a white headband leans over a glowing miniature of a modern coastal city at night and sets one more small lamp into the dark sand." width="100%"></a>
 </p>
 
-# Dubai night lights
+# Dubai night lights: satellite data by year, 1992 to 2024
 
 **Satellites measured 67% more light coming off Dubai's land in 2024 than in 2013. The land under the city's glow grew
 about fourfold, from 694 km² in 1992 to 2,858 km² in 2024.**
 
-How bright Dubai is at night, year by year since 1992: totals for the whole region and for 5,226 neutral squares of
-1 km, on the same grid as the built-up and green series of
+Open night lights data for Dubai as CSV, for maps, stories and research on how the city grew: how bright it is, year by
+year since 1992, for the whole region and for 5,226 neutral squares of 1 km. The squares are on the same grid as the built-up and green series of
 [dubai-from-space](https://github.com/taza-ae/dubai-from-space), so light can be read against roofs. Two satellite
 records are kept side by side, with the known breaks marked.
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+**[Move the year slider: Dubai at night, 1992 to 2024](https://taza-ae.github.io/dubai-night-lights/)** ·
 **[Open the map of Dubai homes](https://taza.ae/)** · [Light by year](data/viirs_by_year.csv) ·
 [Glow since 1992](data/harmonized_by_year.csv) · [1 km grid](data/grid/) · [Method](METHOD.md) ·
 [Sources](SOURCES.md) · [How to credit](#how-to-credit)
@@ -30,8 +31,9 @@ Taza is a Dubai company that makes a free map of Dubai homes and publishes open 
   They brightened by 45% since 2013; squares built up between 2000 and 2020 doubled (+105%).
 - **The glow spreads faster than the roofs.** Between 1995 and 2020 the land under glow grew 2.9 times and the ground
   under roofs 2.0 times. Roads, ports, airports and building sites shine too.
-- **The dark is getting less dark.** In 720 desert squares with no roof within 3 km, VIIRS saw some light in 9% of
-  them in 2013 and in 47% in 2024.
+- **The desert may be getting less dark.** In 720 desert squares with no roof within 3 km, VIIRS saw some light in 9%
+  of them in 2013 and in 47% in 2024. Take it as a hint: the largest jump, from 17% to 30%, came in one year,
+  2019, and the filter that removes faint light from the yearly files may have started to let more of it through.
 
 <p align="center">
   <picture>
@@ -87,7 +89,7 @@ far and how strongly the city is lit.
 | [`data/lights_vs_built.csv`](data/lights_vs_built.csv) | Light against built-up surface (GHSL) for 1995 to 2020 |
 | [`data/threshold_sensitivity.csv`](data/threshold_sensitivity.csv) | Lit area at seven radiance and six DN thresholds, every year |
 | [`data/grid/`](data/grid/) | 5,226 squares of 1 km: `cells.csv`, `viirs_radiance_by_year.csv`, `harmonized_dn_by_year.csv` |
-| [`checks/`](checks/) | Two copies of VIIRS compared, the 2013 sensor change, saturation, light over the sea, empty desert |
+| [`checks/`](checks/) | Two copies of VIIRS compared, the 2013 sensor change, saturation, light over the sea, empty desert, and [when each source was last looked at](checks/last_checked.csv) |
 | [`scripts/`](scripts/) | Fetch, build and draw: everything rebuilds from the open sources |
 
 Every column is described in [`DATA-DICTIONARY.md`](DATA-DICTIONARY.md). Squares are named `E{km east}N{km north}` in
@@ -129,6 +131,12 @@ GHSL. Every step and test is in [`METHOD.md`](METHOD.md).
 - **Years only.** Open monthly composites need an account at their publisher, so they are not here.
 - No community, district or building names or outlines are used. This is not a ranking of places to live.
 
+## How fresh it is
+
+The sources add one year at a time, usually in the second half of the next year. A script asks all three every month and
+writes what it found to [`checks/last_checked.csv`](checks/last_checked.csv); when a new year or version appears, the
+tables and the page are rebuilt.
+
 ## FAQ
 
 **How much brighter is Dubai than before?** Satellites measured 67% more light over its land in 2024 than in 2013. The
@@ -154,7 +162,7 @@ left out of our totals.
   title        = {Dubai night lights: how the city lit up, every year since 1992},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-night-lights}},
-  note         = {Version 1.0.1. VIIRS night lights: Earth Observation Group; harmonised series: Li et al.}
+  note         = {Version 1.1.0. VIIRS night lights: Earth Observation Group; harmonised series: Li et al.}
 }
 ```
 
@@ -178,13 +186,11 @@ light seen from space, not population or income. Short facts are in [`FACTS.md`]
 
 <div dir="rtl">
 
-رصدت الأقمار الصناعية في عام 2024 ضوءاً صادراً عن أراضي دبي يزيد بنسبة 67% على عام 2013. واتسعت مساحة الأرض الواقعة تحت
-وهج المدينة نحو أربعة أضعاف، من 694 كم² في 1992 إلى 2,858 كم² في 2024. البيانات سنوية ومتاحة لشبكة مربعات بطول 1 كم،
-وهي تقيس الضوء المرئي من الفضاء، لا عدد السكان ولا مستوى الدخل.
+رصدت الأقمار الصناعية في عام 2024 ضوءاً صادراً عن أراضي دبي يزيد بنسبة 67% على ما رصدته في عام 2013. واتسعت الأرض الواقعة
+تحت وهج المدينة إلى نحو أربعة أضعاف مساحتها، من 694 كم² في عام 1992 إلى 2,858 كم² في عام 2024. البيانات سنوية، ومتاحة
+لشبكة من المربعات طول ضلع كل منها كيلومتر واحد، وهي تقيس الضوء المرئي من الفضاء، لا عدد السكان ولا مستوى الدخل.
 
 </div>
-
-*Arabic summary not checked by a native speaker.*
 
 ## Licence
 
