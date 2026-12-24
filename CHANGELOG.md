@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+No change to the data, the tables or the code: the release that is archived on Zenodo, so that this work can be cited
+by DOI.
+
 ## 1.1.0
 
 - New page with a year slider, 1992 to 2024, in English and Arabic: https://taza-ae.github.io/dubai-night-lights/. It

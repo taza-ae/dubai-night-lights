@@ -162,7 +162,7 @@ left out of our totals.
   title        = {Dubai night lights: how the city lit up, every year since 1992},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-night-lights}},
-  note         = {Version 1.1.0. VIIRS night lights: Earth Observation Group; harmonised series: Li et al.}
+  note         = {Version 1.1.1. VIIRS night lights: Earth Observation Group; harmonised series: Li et al.}
 }
 ```
 
