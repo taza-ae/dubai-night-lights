@@ -4,6 +4,8 @@
 
 # Dubai night lights: satellite data by year, 1992 to 2024
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25604604.svg)](https://doi.org/10.5281/zenodo.25604604)
+
 **Satellites measured 67% more light coming off Dubai's land in 2024 than in 2013. The land under the city's glow grew
 about fourfold, from 694 km² in 1992 to 2,858 km² in 2024.**
 
@@ -162,6 +164,7 @@ left out of our totals.
   title        = {Dubai night lights: how the city lit up, every year since 1992},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-night-lights}},
+  doi          = {10.5281/zenodo.25604604},
   note         = {Version 1.1.1. VIIRS night lights: Earth Observation Group; harmonised series: Li et al.}
 }
 ```
@@ -201,6 +204,7 @@ Details in [`LICENSE.md`](LICENSE.md). None of the source organisations has revi
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25604604) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-night-lights) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-night-lights)
 

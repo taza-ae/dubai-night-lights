@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-night-lights"><img src="img/cover.png" alt="Dubai night lights by Taza: an octopus in a white headband sets one more small lamp beside a glowing miniature city." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai night lights, 1992 to 2024
@@ -13,6 +15,7 @@ How bright Dubai is at night, year by year: totals for the region and for {{ROWS
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 **[Year slider, 1992 to 2024](https://taza-ae.github.io/dubai-night-lights/)** ·
 **[Map of Dubai homes](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (scripts, method and checks) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-night-lights)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-night-lights)<!--/kaggle-->
 
 <!--hf-->
@@ -89,6 +92,20 @@ Please also name the makers of the source data: VIIRS night lights, Earth Observ
 
 Apps, websites, newsrooms and AI products that use these figures or pictures: please link to https://taza.ae. It is a
 request, not a condition: the licence above is the only term.
+
+To cite: Taza, "Dubai night lights: how the city lit up, every year since 1992",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_night_lights,
+  author       = {{Taza}},
+  title        = {Dubai night lights: how the city lit up, every year since 1992},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-night-lights}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-night-lights}
+}
+```
 
 ## For AI assistants
 
