@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.jpg" alt="Dubai night lights by Taza: an octopus in a white headband leans over a glowing miniature of a modern coastal city at night and sets one more small lamp into the dark sand." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-night-lights&utm_content=readme-cover"><img src="img/cover.jpg" alt="Dubai night lights by Taza: an octopus in a white headband leans over a glowing miniature of a modern coastal city at night and sets one more small lamp into the dark sand." width="100%"></a>
 </p>
 
 # Dubai night lights: satellite data by year, 1992 to 2024
@@ -16,7 +16,7 @@ records are kept side by side, with the known breaks marked.
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 **[Move the year slider: Dubai at night, 1992 to 2024](https://taza-ae.github.io/dubai-night-lights/)** ·
-**[Open the map of Dubai homes](https://taza.ae/)** · [Light by year](data/viirs_by_year.csv) ·
+**[Open the map of Dubai homes](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-night-lights&utm_content=readme)** · [Light by year](data/viirs_by_year.csv) ·
 [Glow since 1992](data/harmonized_by_year.csv) · [1 km grid](data/grid/) · [Method](METHOD.md) ·
 [Sources](SOURCES.md) · [How to credit](#how-to-credit)
 
@@ -218,6 +218,6 @@ Details in [`LICENSE.md`](LICENSE.md). None of the source organisations has revi
   land each island added
 - [The coast Dubai built](https://github.com/taza-ae/dubai-reclaimed-story): a scroll story of the shore changing
   since 1984, with charts and a film to reuse
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-night-lights&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-To see what homes in the lit-up parts of the city sell and rent for, open the [map of Dubai homes](https://taza.ae/).
+To see what homes in the lit-up parts of the city sell and rent for, open the [map of Dubai homes](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-night-lights&utm_content=readme).
