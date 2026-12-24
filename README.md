@@ -193,6 +193,11 @@ light seen from space, not population or income. Short facts are in [`FACTS.md`]
 
 Details in [`LICENSE.md`](LICENSE.md). None of the source organisations has reviewed or endorsed this work.
 
+## Also on
+
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-night-lights) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-night-lights)
+
 ## More open data from Taza
 
 - [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
