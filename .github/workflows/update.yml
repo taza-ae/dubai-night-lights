@@ -1,10 +1,12 @@
-# Four times a year: looks for a new year in the open sources and rebuilds the tables.
+# Once a month: asks the open sources whether they hold a newer year or version and writes the answer to
+# checks/last_checked.csv. That dated line is the reason for the monthly commit: it shows readers how fresh the
+# tables are. When a source does hold something new, the tables and the page are rebuilt from it.
 # Pictures in img/ and the texts are redone by hand when a year is added (fonts differ on the runner).
 name: Look for a new year
 
 on:
   schedule:
-    - cron: "23 4 12 2,5,8,11 *"
+    - cron: "23 4 12 * *"
   workflow_dispatch:
 
 permissions:
@@ -23,18 +25,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet -r requirements.txt
-      - run: python scripts/fetch.py --cache cache
-      - run: python scripts/build.py --cache cache --out .
-      - run: python -m unittest discover -s tests
-      - name: Commit if anything changed
+      - run: |
+          git config user.name "Taza"
+          git config user.email "info@taza.ae"
+      - name: Ask the sources
+        id: look
+        run: python scripts/look.py
+      - name: Keep the date of this look
         run: |
-          if [ -n "$(git status --porcelain data checks)" ]; then
-            git config user.name "Taza"
-            git config user.email "info@taza.ae"
-            git add data checks
-            git commit -m "Update tables from the open sources"
-            git push
-          else
-            echo "Nothing new."
-          fi
+          git add checks/last_checked.csv
+          git diff --cached --quiet || { git commit -m "Look at the sources for a new year"; git push; }
+      - name: Rebuild the tables and the page
+        if: steps.look.outputs.new == 'true'
+        run: |
+          pip install --quiet -r requirements.txt
+          python scripts/fetch.py --cache cache
+          python scripts/build.py --cache cache --out .
+          python scripts/page_data.py
+          python -m unittest discover -s tests
+          git add data checks docs .github/editions
+          git diff --cached --quiet || { git commit -m "Update tables from the open sources"; git push; }
+      - name: Fail if a source did not answer
+        if: steps.look.outputs.silent != ''
+        run: |
+          echo "No answer from: ${{ steps.look.outputs.silent }}"
+          exit 1

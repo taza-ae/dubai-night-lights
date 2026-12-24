@@ -121,6 +121,17 @@ Light outside the land mask, by year.
 | `viirs_on_dmsp_scale_2013` | From VIIRS |
 | `difference_pct` | Difference (%) |
 
+## `checks/last_checked.csv`
+
+When each open source was last asked for something newer, and what it held. Written every month by `scripts/look.py`.
+
+| Column | Meaning |
+|---|---|
+| `source` | Source asked |
+| `looked_on` | Day of the last answer |
+| `version` | Version the source shows as its latest |
+| `newest_year` | Newest year in that version |
+
 ## `checks/viirs_copies.csv`
 
 Two open copies of the VIIRS composite compared over Dubai's land.
@@ -154,7 +165,7 @@ VIIRS radiance of each 1 km square (rows) and year (columns), nW/cm²/sr, averag
 | Column | Meaning |
 |---|---|
 | `cell` | Square name |
-| `2012` to `2024` | Mean radiance in that year (nW/cm²/sr) |
+| one column a year, `2012` on | Mean radiance in that year (nW/cm²/sr) |
 
 ## `data/grid/harmonized_dn_by_year.csv`
 
@@ -163,4 +174,4 @@ Harmonised value of each 1 km square (rows) and year (columns), 0 to 63, with se
 | Column | Meaning |
 |---|---|
 | `cell` | Square name |
-| `1992` to `2024` | Mean value in that year (0 to 63) |
+| one column a year, `1992` on | Mean value in that year (0 to 63) |

@@ -107,6 +107,19 @@ def spearman(a, b):
     return float(np.corrcoef(average_ranks(a), average_ranks(b))[0, 1])
 
 
+def describe_years(out, table, words, years):
+    """Keep the column descriptions of the editions in step with the years of a wide table."""
+    path = os.path.join(out, ".github/editions/dubai-night-lights/columns.json")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        c = json.load(f)
+    c[table]["columns"] = {"cell": c[table]["columns"]["cell"], **{str(y): words % y for y in years}}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(c, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", default="cache")
@@ -224,6 +237,9 @@ def main():
     write_csv(os.path.join(O, "data/grid/harmonized_dn_by_year.csv"), ["cell"] + dn_years,
               [[ids[i]] + [r(dn_cell[y][i], 1) for y in dn_years] for i in range(len(ids))])
 
+    describe_years(O, "viirs_radiance_by_year.csv", "Mean radiance in %d (nW/cm²/sr)", viirs_years)
+    describe_years(O, "harmonized_dn_by_year.csv", "Mean value in %d (0 to 63)", dn_years)
+
     # ---- Lights against built-up surface --------------------------------------------------------------
     rows = []
     for e in (1995, 2000, 2005, 2010, 2015, 2020):
@@ -325,6 +341,7 @@ def main():
         "points_per_square": npts,
         "viirs_years": [viirs_years[0], viirs_years[-1]],
         "harmonized_years": [dn_years[0], dn_years[-1]],
+        "openlandmap_record": src.get("openlandmap_record"),
         "harmonized_figshare_version": src.get("harmonized_version"),
         "harmonized_doi": src.get("harmonized_doi"),
         "thresholds": {"viirs_lit": VIIRS_LIT, "viirs_bright": VIIRS_BRIGHT, "dn_low": DN_LOW, "dn_lit": DN_LIT,
