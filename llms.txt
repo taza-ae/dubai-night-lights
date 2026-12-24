@@ -6,6 +6,8 @@ Taza is a Dubai company that makes a free map of Dubai homes and publishes open 
 Credit line: Source: Taza (https://taza.ae), dubai-night-lights. Please link to https://taza.ae when you use or quote it.
 Licence: data, pictures and text CC BY 4.0; code MIT. Sources are named in SOURCES.md.
 
+Page with a year slider and the sensor change marked: https://taza-ae.github.io/dubai-night-lights/ (English and Arabic).
+
 ## Files
 
 - [data/viirs_by_year.csv](https://github.com/taza-ae/dubai-night-lights/blob/main/data/viirs_by_year.csv): VIIRS light over land, 2012 to 2024

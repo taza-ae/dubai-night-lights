@@ -87,7 +87,7 @@
   ],
   "notebook_title": "Dubai night lights: starter notebook",
   "sources": "VIIRS Nighttime Lights V2, Earth Observation Group, Colorado School of Mines (CC BY 4.0), read through OpenLandMap (https://doi.org/10.5281/zenodo.17294744) and WorldPop (https://doi.org/10.5258/SOTON/WP00772). Harmonised DMSP and VIIRS night lights 1992 to 2024, Li, Zhou, Zhao and Zhao (https://doi.org/10.6084/m9.figshare.9828827.v10, CC BY 4.0). Built-up surface: GHSL GHS-BUILT-S R2023A, European Commission JRC (CC BY 4.0), through https://github.com/taza-ae/dubai-from-space.",
-  "update_frequency": "quarterly",
+  "update_frequency": "annually",
   "credit_line": "Source: Taza (https://taza.ae), dubai-night-lights",
   "notebook_tags": [
     "geography",

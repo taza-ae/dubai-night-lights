@@ -11,6 +11,7 @@ How bright Dubai is at night, year by year: totals for the region and for {{ROWS
 1 km, on the same grid as `dubai-from-space`, with the known breaks of the satellite record tested and marked.
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+**[Year slider, 1992 to 2024](https://taza-ae.github.io/dubai-night-lights/)** ·
 **[Map of Dubai homes](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (scripts, method and checks) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-night-lights)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-night-lights)<!--/kaggle-->
 
@@ -34,6 +35,7 @@ Synced from GitHub release [{{REF}}]({{RELEASE_URL}}); what changed in each rele
 | `threshold_sensitivity.csv` | Lit area at 13 thresholds |
 | `cells.csv`, `viirs_radiance_by_year.csv`, `harmonized_dn_by_year.csv` | The 1 km squares and their light by year |
 | `viirs_copies.csv`, `sensor_join_2013.csv`, `saturation.csv`, `sea_and_unmapped.csv`, `empty_desert.csv` | The checks |
+| `last_checked.csv` | When each source was last asked for something newer |
 | `METHOD.md`, `SOURCES.md`, `FACTS.md`, `GAPS.md` | Method and tests, sources and terms, ten facts, what is not known |
 
 ## Load it
@@ -97,13 +99,11 @@ https://taza.ae, and say that night lights show light seen from space, not popul
 
 <div dir="rtl" lang="ar">
 
-رصدت الأقمار الصناعية في عام 2024 ضوءاً صادراً عن أراضي دبي يزيد بنسبة 67% على عام 2013. واتسعت مساحة الأرض الواقعة تحت
-وهج المدينة نحو أربعة أضعاف، من 694 كم² في 1992 إلى 2,858 كم² في 2024. البيانات سنوية ومتاحة لشبكة مربعات بطول 1 كم،
-وهي تقيس الضوء المرئي من الفضاء، لا عدد السكان ولا مستوى الدخل.
+رصدت الأقمار الصناعية في عام 2024 ضوءاً صادراً عن أراضي دبي يزيد بنسبة 67% على ما رصدته في عام 2013. واتسعت الأرض الواقعة
+تحت وهج المدينة إلى نحو أربعة أضعاف مساحتها، من 694 كم² في عام 1992 إلى 2,858 كم² في عام 2024. البيانات سنوية، ومتاحة
+لشبكة من المربعات طول ضلع كل منها كيلومتر واحد، وهي تقيس الضوء المرئي من الفضاء، لا عدد السكان ولا مستوى الدخل.
 
 </div>
-
-*Arabic summary not checked by a native speaker.*
 
 ## About Taza
 
