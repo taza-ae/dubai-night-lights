@@ -14,7 +14,7 @@ year since 1992, for the whole region and for 5,226 neutral squares of 1 km. The
 [dubai-from-space](https://github.com/taza-ae/dubai-from-space), so light can be read against roofs. Two satellite
 records are kept side by side, with the known breaks marked.
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 **[Move the year slider: Dubai at night, 1992 to 2024](https://taza-ae.github.io/dubai-night-lights/)** ·
 **[Open the map of Dubai homes](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-night-lights&utm_content=readme)** · [Light by year](data/viirs_by_year.csv) ·
 [Glow since 1992](data/harmonized_by_year.csv) · [1 km grid](data/grid/) · [Method](METHOD.md) ·
@@ -207,6 +207,12 @@ Details in [`LICENSE.md`](LICENSE.md). None of the source organisations has revi
 [Zenodo](https://doi.org/10.5281/zenodo.25604604) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-night-lights) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-night-lights)
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-night-lights&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-night-lights&utm_content=about)**
 
 ## More open data from Taza
 

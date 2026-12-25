@@ -12,7 +12,7 @@ about fourfold, from 694 km² in 1992 to 2,858 km² in 2024.**
 How bright Dubai is at night, year by year: totals for the region and for {{ROWS:data/grid/cells.csv}} neutral squares of
 1 km, on the same grid as `dubai-from-space`, with the known breaks of the satellite record tested and marked.
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 **[Year slider, 1992 to 2024](https://taza-ae.github.io/dubai-night-lights/)** ·
 **[Map of Dubai homes](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (scripts, method and checks) ·
 [DOI {{DOI}}](https://doi.org/{{DOI}}) ·
@@ -124,5 +124,8 @@ https://taza.ae, and say that night lights show light seen from space, not popul
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes. Questions and corrections:
-[open an issue on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
+
+Questions and corrections: [open an issue on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.
