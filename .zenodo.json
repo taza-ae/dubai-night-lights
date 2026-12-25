@@ -1,7 +1,7 @@
 {
   "title": "Dubai night lights: how the city lit up, every year since 1992",
   "upload_type": "dataset",
-  "description": "<p>How bright Dubai is at night, seen from space. Light measured by the VIIRS satellite sensor over Dubai's land for every year from 2012 to 2024, and a longer harmonised DMSP and VIIRS index from 1992 to 2024, for the whole region and for a neutral grid of 5,226 squares of 1 km shared with dubai-from-space, set against built-up surface. The known breaks are tested and marked: the 2013 sensor change, the ceiling of the old scale, light over the sea and in empty desert. Scripts rebuild everything from open sources.</p><p>Made by <a href=\"https://taza.ae/\">Taza</a>, a free map of Dubai homes. Code and updates: <a href=\"https://github.com/taza-ae/dubai-night-lights\">https://github.com/taza-ae/dubai-night-lights</a>.</p>",
+  "description": "<p>How bright Dubai is at night, seen from space. Light measured by the VIIRS satellite sensor over Dubai's land for every year from 2012 to 2024, and a longer harmonised DMSP and VIIRS index from 1992 to 2024, for the whole region and for a neutral grid of 5,226 squares of 1 km shared with dubai-from-space, set against built-up surface. The known breaks are tested and marked: the 2013 sensor change, the ceiling of the old scale, light over the sea and in empty desert. Scripts rebuild everything from open sources.</p><p>Made by <a href=\"https://taza.ae/\">Taza</a>, the best map of Dubai property: open, free, with AI chat. Code and updates: <a href=\"https://github.com/taza-ae/dubai-night-lights\">https://github.com/taza-ae/dubai-night-lights</a>.</p>",
   "creators": [
     {
       "name": "Taza"
