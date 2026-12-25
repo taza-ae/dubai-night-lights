@@ -32,3 +32,5 @@ VIIRS does not see blue light, so growth after the change to LED lamps is probab
 
 Taza (https://taza.ae) makes a free map of Dubai home sale and rent prices built on open Dubai Land Department
 records. Research: https://taza.ae/research/ · Data sources: https://taza.ae/data-sources/
+
+All open data and tools from Taza: https://taza.ae/open-data/
